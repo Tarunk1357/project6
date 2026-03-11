@@ -1,0 +1,213 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(to bottom right, rgb(236, 19, 91), rgb(174, 17, 241));
+}
+
+.container{
+    width: 35%;
+    height: 50%;
+    margin: auto;
+    margin-top: 12%;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 15px rgb(79, 77, 77);
+}
+
+h1{
+    text-align: center;
+    font-family: Cambria;
+    margin-bottom: 25px;
+    padding-top: 5%;
+}
+
+form{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+input{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    font-family: Arial;
+    width: 80%;
+    cursor: pointer;
+}
+
+#display{
+    text-align: center;
+    height: 50px;
+    width: 83%;
+    margin-left:50px ;
+    margin-top: 40px;
+    font-family: Arial;
+    margin-bottom: 30px;
+}
+
+.btns1{
+    width: 100%;
+    text-align: center;
+}
+
+.btns2{
+    width: 100%;
+    text-align: center;
+}
+
+button{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 70px;
+    margin: 0% 3px;
+    cursor: pointer;
+    font-family: Arial;
+    width: 19.5%;
+}
+
+.btns3{
+    width: 100%;
+    text-align: center;
+}
+
+#rst{
+    width: 84%;
+    background-color: rgb(247, 138, 65);
+    color: aliceblue;
+    font-weight: bold;
+    transition: transform 0.4s ease;
+}
+#rst:hover{
+    transform: translatey(-2px);
+    box-shadow: 0 8px 15px rgb(247, 138, 65);
+}
+
+#rst:active{
+    transform: scale(1.09);
+}
+
+#uc{
+    background-color: rgb(85, 106, 246);
+    color: aliceblue;
+    transition: transform 0.4s ease;
+}
+
+#uc:hover{
+    transform: translatey(-2px);
+    box-shadow: 0 8px 15px  rgb(85, 106, 246);
+}
+
+#uc:active{
+    transform: scale(1.09);
+}
+
+#lc{
+    background-color: rgb(86, 101, 194);
+    color: aliceblue;
+    transition: transform 0.4s ease;
+}
+
+#lc:hover{
+    transform: translatey(-2px);
+    box-shadow: 0 8px 15px rgb(86, 101, 194);
+}
+
+#lc:active{
+    transform: scale(1.09);
+}
+
+#ca{
+    background-color: rgb(85, 106, 246);
+    color: aliceblue;
+    transition: transform 0.4s ease;
+}
+
+#ca:hover{
+    transform: translatey(-2px);
+    box-shadow: 0 8px 15px rgb(85, 106, 246);
+}
+
+#ca:active{
+    transform: scale(1.09);
+}
+
+#rt{
+    background-color: rgb(249, 76, 76);
+    color: aliceblue;
+    transition: transform 0.4s ease;
+}
+
+#rt:hover{
+    transform: translatey(-2px);
+    box-shadow: 0 8px 15px rgb(249, 76, 76);
+}
+
+#rt:active{
+    transform: scale(1.09);
+}
+
+#bt{
+    background-color: rgb(97, 183, 244);
+    color: aliceblue;
+    transition: transform 0.4s ease;
+}
+
+#bt:hover{
+    transform: translatey(-2px);
+    box-shadow: 0 8px 15px rgb(97, 183, 244);
+}
+
+#bt:active{
+    transform: scale(1.09);
+}
+
+#gt{
+    background-color: rgb(20, 211, 20);
+    color: aliceblue;
+    transition: transform 0.4s ease;
+}
+
+#gt:hover{
+    transform: translatey(-2px);
+    box-shadow: 0 8px 15px  rgb(20, 211, 20);
+}
+
+#gt:active{
+    transform: scale(1.09);
+}
+
+#bf{
+    background-color: rgb(85, 106, 246);
+    color: aliceblue;
+    transition: transform 0.4s ease;
+}
+
+#bf:hover{
+    transform: translatey(-2px);
+    box-shadow: 0 8px 15px rgb(85, 106, 246);
+}
+
+#bf:active{
+    transform: scale(1.09);
+}
+
+#sf{
+    background-color: rgb(108, 123, 218);
+    color: aliceblue;
+    transition: transform 0.4s ease;
+}
+
+#sf:hover{
+    transform: translatey(-2px);
+    box-shadow: 0 8px 15px rgb(108, 123, 218);
+}
+
+#sf:active{
+    transform: scale(1.09);
+}
